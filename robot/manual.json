@@ -1,0 +1,44 @@
+{
+ "_info": "Prețuri scrise de mână pentru fructele pe care Ministerul nu le publică, plus cifrele pentru calculatorul de irigare. Schimbați un număr, apăsați Commit, iar robotul pune valorile noi în preturi.json în câteva minute. Prețurile sunt în lei pe kilogram, cu ridicata (angro).",
+ "prices": {
+  "cherry": {"min": 30, "max": 40, "avg": 35, "date": "2026-07",
+   "note": {"ro": "Cireșe, cu ridicata, iulie 2026", "ru": "Черешня, опт, июль 2026", "en": "Sweet cherries, wholesale, July 2026"},
+   "src": "EastFruit / Logos Press", "url": "https://logos-pres.md/noutati/preturile-la-ciresele-de-copac-de-pe-piata-interna-s-au-aliniat-la-cele-de-export/"},
+  "sour": {"min": null, "max": null, "avg": 9.86, "date": "2025",
+   "note": {"ro": "Vișine, media pe piața internă, sezonul 2025", "ru": "Вишня, средняя цена внутри страны, сезон 2025", "en": "Sour cherries, home-market average, 2025 season"},
+   "src": "Radio Moldova", "url": "https://radiomoldova.md/p/74013"},
+  "apricot": {"min": null, "max": null, "avg": 11.67, "date": "2026-07",
+   "note": {"ro": "Caise, estimare la poarta fermei, iulie 2026", "ru": "Абрикос, оценка цены у фермы, июль 2026", "en": "Apricots, farm-gate estimate, July 2026"},
+   "src": "Selina Wamucii (FAOSTAT)", "url": "https://www.selinawamucii.com/insights/prices/moldova/apricots/"},
+  "peach": {"min": null, "max": null, "avg": 9.1, "date": "2026-09",
+   "note": {"ro": "Piersici, estimare la poarta fermei, septembrie 2026", "ru": "Персик, оценка цены у фермы, сентябрь 2026", "en": "Peaches, farm-gate estimate, September 2026"},
+   "src": "Selina Wamucii (FAOSTAT)", "url": "https://www.selinawamucii.com/insights/market/moldova/peaches"},
+  "pear": {"min": 17.6, "max": 31, "avg": 24.3, "date": "2026-12",
+   "note": {"ro": "Pere, cu ridicata, ultimele 4 săptămâni", "ru": "Груша, опт, последние 4 недели", "en": "Pears, wholesale, last 4 weeks"},
+   "src": "Tridge", "url": "https://dir.tridge.com/prices/fresh-pear/MD"},
+  "walnut": {"min": null, "max": null, "avg": 50, "date": "2026-11",
+   "note": {"ro": "Nuci în coajă, cu ridicata, toamna 2026 (miezul: 140 lei/kg)", "ru": "Орех в скорлупе, опт, осень 2026 (ядро: 140 лей/кг)", "en": "Walnuts in shell, wholesale, autumn 2026 (kernels: 140 lei/kg)"},
+   "src": "EastFruit / FreshPlaza", "url": "https://www.freshplaza.com/article/9894849/moldovan-walnut-prices-reach-us-2-94-kg-as-rainfall-affects-kernel-quality/"}
+ },
+ "irrigation": {
+  "date": "2026-12-21",
+  "drip_eur_ha": [1800, 5000],
+  "drip_default_eur_ha": 3000,
+  "sprinkler_usd_ha": [1500, 2500],
+  "life_years": [12, 17],
+  "water_drip_m3_ha": [800, 1000],
+  "water_sprinkler_m3_ha": [1200, 2400],
+  "yield_gain": [0.2, 0.35, 0.5],
+  "subsidy_pct": 50,
+  "subsidy_cap_lei": 3000000,
+  "kwh_per_m3": 0.25,
+  "lei_per_kwh": 4.58,
+  "upkeep_pct": 3,
+  "sources": [
+   {"t": "Costul sistemelor prin picurare (agrobiznes.md)", "url": "https://agrobiznes.md/instalarea-sistemului-de-irigare-avantaje-si-costuri.html"},
+   {"t": "Ghid practic de irigare, MAIA 2021", "url": "https://maia.gov.md/sites/default/files/Documente%20atasate%20Advance%20Pagines/Ghid%20practic%20irigarea%20culturilor%20agricole%20de%20valoare%20%C3%AEnalt%C4%83%20%28edi%C8%9Bie%20actualizat%C4%83%29.pdf"},
+   {"t": "Subvenții AIPA pentru irigare (agromedia.md)", "url": "https://agromedia.md/finantarea-agricultorului/subventii/noi-conditii-de-subventionare-a-asociatiilor-utilizatorilor-de-apa-pentru-irigatii"},
+   {"t": "Tariful la energie electrică, ANRE 25.11.2026 (Logos Press)", "url": "https://logos-pres.md/en/news/electricity-prices-have-risen-again/"}
+  ]
+ }
+}
