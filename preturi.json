@@ -1,0 +1,489 @@
+{
+ "bulletins": [
+  "2026-02-09",
+  "2026-02-16",
+  "2026-03-09",
+  "2026-04-06",
+  "2026-04-16",
+  "2026-05-06",
+  "2026-05-18",
+  "2026-06-03",
+  "2026-06-19",
+  "2026-07-06",
+  "2026-07-17",
+  "2026-08-06",
+  "2026-08-19",
+  "2026-09-02",
+  "2026-09-16",
+  "2026-10-06",
+  "2026-10-19",
+  "2026-11-07",
+  "2026-11-11",
+  "2026-11-19",
+  "2026-12-07"
+ ],
+ "checked": "2026-12-21",
+ "fx": {
+  "EUR": 20.0942,
+  "USD": 18.7568,
+  "date": "2026-12-21",
+  "src": "BNM"
+ },
+ "history": {
+  "apple": [
+   [
+    "2026-02-09",
+    6.8,
+    10.6,
+    8.7
+   ],
+   [
+    "2026-02-16",
+    5.0,
+    11.0,
+    8.0
+   ],
+   [
+    "2026-03-09",
+    5.0,
+    14.0,
+    9.5
+   ],
+   [
+    "2026-04-06",
+    7.4,
+    11.8,
+    9.6
+   ],
+   [
+    "2026-04-16",
+    7.4,
+    11.8,
+    9.6
+   ],
+   [
+    "2026-05-06",
+    5.2,
+    10.5,
+    7.85
+   ],
+   [
+    "2026-05-18",
+    4.7,
+    9.45,
+    7.08
+   ],
+   [
+    "2026-06-03",
+    4.7,
+    9.45,
+    7.08
+   ],
+   [
+    "2026-06-19",
+    4.7,
+    9.45,
+    7.08
+   ],
+   [
+    "2026-07-06",
+    4.7,
+    9.45,
+    7.08
+   ],
+   [
+    "2026-07-17",
+    4.5,
+    10.0,
+    7.25
+   ],
+   [
+    "2026-08-06",
+    5.0,
+    11.0,
+    8.0
+   ],
+   [
+    "2026-08-19",
+    7.0,
+    10.5,
+    8.75
+   ],
+   [
+    "2026-09-02",
+    7.0,
+    14.5,
+    10.75
+   ],
+   [
+    "2026-09-16",
+    5.0,
+    9.0,
+    7.0
+   ],
+   [
+    "2026-10-06",
+    2.4,
+    7.5,
+    4.95
+   ],
+   [
+    "2026-10-19",
+    2.0,
+    8.5,
+    5.25
+   ],
+   [
+    "2026-11-07",
+    4.3,
+    11.5,
+    7.9
+   ],
+   [
+    "2026-11-11",
+    5.0,
+    12.0,
+    8.5
+   ],
+   [
+    "2026-11-19",
+    2.1,
+    8.8,
+    5.25
+   ],
+   [
+    "2026-12-07",
+    4.3,
+    11.5,
+    7.9
+   ]
+  ],
+  "grape": [
+   [
+    "2026-02-09",
+    8.6,
+    13.0,
+    10.8
+   ],
+   [
+    "2026-02-16",
+    8.6,
+    13.0,
+    10.8
+   ],
+   [
+    "2026-03-09",
+    8.0,
+    10.0,
+    9.0
+   ],
+   [
+    "2026-04-06",
+    5.5,
+    9.5,
+    7.5
+   ],
+   [
+    "2026-04-16",
+    5.5,
+    9.5,
+    7.5
+   ],
+   [
+    "2026-05-06",
+    3.0,
+    5.6,
+    4.3
+   ],
+   [
+    "2026-09-02",
+    15.0,
+    35.0,
+    25.0
+   ],
+   [
+    "2026-09-16",
+    14.0,
+    38.0,
+    26.0
+   ],
+   [
+    "2026-10-06",
+    7.0,
+    16.0,
+    11.5
+   ],
+   [
+    "2026-10-19",
+    12.0,
+    34.0,
+    23.0
+   ],
+   [
+    "2026-11-07",
+    14.0,
+    36.0,
+    25.0
+   ],
+   [
+    "2026-11-11",
+    11.0,
+    31.0,
+    21.0
+   ],
+   [
+    "2026-11-19",
+    12.0,
+    32.0,
+    22.0
+   ],
+   [
+    "2026-12-07",
+    14.0,
+    36.0,
+    25.0
+   ]
+  ],
+  "plum": [
+   [
+    "2026-02-09",
+    8.5,
+    12.6,
+    10.55
+   ],
+   [
+    "2026-02-16",
+    10.0,
+    15.0,
+    12.5
+   ],
+   [
+    "2026-03-09",
+    15.0,
+    22.0,
+    18.5
+   ],
+   [
+    "2026-08-06",
+    9.0,
+    10.0,
+    9.5
+   ],
+   [
+    "2026-08-19",
+    7.0,
+    11.5,
+    9.25
+   ],
+   [
+    "2026-09-02",
+    8.0,
+    12.5,
+    10.25
+   ],
+   [
+    "2026-09-16",
+    8.0,
+    10.0,
+    9.0
+   ],
+   [
+    "2026-10-06",
+    2.6,
+    7.0,
+    4.8
+   ],
+   [
+    "2026-10-19",
+    2.4,
+    8.1,
+    5.25
+   ],
+   [
+    "2026-11-07",
+    13.5,
+    19.0,
+    16.25
+   ],
+   [
+    "2026-11-11",
+    12.4,
+    25.1,
+    18.75
+   ],
+   [
+    "2026-11-19",
+    2.2,
+    9.4,
+    5.8
+   ],
+   [
+    "2026-12-07",
+    13.5,
+    19.0,
+    16.25
+   ]
+  ]
+ },
+ "irig": {
+  "date": "2026-12-21",
+  "drip_default_eur_ha": 3000,
+  "drip_eur_ha": [
+   1800,
+   5000
+  ],
+  "kwh_per_m3": 0.25,
+  "lei_per_kwh": 4.58,
+  "life_years": [
+   12,
+   17
+  ],
+  "sources": [
+   {
+    "t": "Costul sistemelor prin picurare (agrobiznes.md)",
+    "url": "https://agrobiznes.md/instalarea-sistemului-de-irigare-avantaje-si-costuri.html"
+   },
+   {
+    "t": "Ghid practic de irigare, MAIA 2021",
+    "url": "https://maia.gov.md/sites/default/files/Documente%20atasate%20Advance%20Pagines/Ghid%20practic%20irigarea%20culturilor%20agricole%20de%20valoare%20%C3%AEnalt%C4%83%20%28edi%C8%9Bie%20actualizat%C4%83%29.pdf"
+   },
+   {
+    "t": "Subvenții AIPA pentru irigare (agromedia.md)",
+    "url": "https://agromedia.md/finantarea-agricultorului/subventii/noi-conditii-de-subventionare-a-asociatiilor-utilizatorilor-de-apa-pentru-irigatii"
+   },
+   {
+    "t": "Tariful la energie electrică, ANRE 25.11.2026 (Logos Press)",
+    "url": "https://logos-pres.md/en/news/electricity-prices-have-risen-again/"
+   }
+  ],
+  "sprinkler_usd_ha": [
+   1500,
+   2500
+  ],
+  "subsidy_cap_lei": 3000000,
+  "subsidy_pct": 50,
+  "upkeep_pct": 3,
+  "water_drip_m3_ha": [
+   800,
+   1000
+  ],
+  "water_sprinkler_m3_ha": [
+   1200,
+   2400
+  ],
+  "yield_gain": [
+   0.2,
+   0.35,
+   0.5
+  ]
+ },
+ "maia": {
+  "date": "2026-12-07",
+  "items": {
+   "apple": {
+    "avg": 7.9,
+    "date": "2026-12-07",
+    "max": 11.5,
+    "min": 4.3
+   },
+   "grape": {
+    "avg": 25.0,
+    "date": "2026-12-07",
+    "max": 36.0,
+    "min": 14.0
+   },
+   "plum": {
+    "avg": 16.25,
+    "date": "2026-12-07",
+    "max": 19.0,
+    "min": 13.5
+   }
+  },
+  "url": "https://maia.gov.md/sites/default/files/Documente%20atasate%20Advance%20Pagines/Pre%C8%9Buri%20estimative%2007.12.2026.pdf"
+ },
+ "manual": {
+  "apricot": {
+   "avg": 11.67,
+   "date": "2026-07",
+   "max": null,
+   "min": null,
+   "note": {
+    "en": "Apricots, farm-gate estimate, July 2026",
+    "ro": "Caise, estimare la poarta fermei, iulie 2026",
+    "ru": "Абрикос, оценка цены у фермы, июль 2026"
+   },
+   "src": "Selina Wamucii (FAOSTAT)",
+   "url": "https://www.selinawamucii.com/insights/prices/moldova/apricots/"
+  },
+  "cherry": {
+   "avg": 35,
+   "date": "2026-07",
+   "max": 40,
+   "min": 30,
+   "note": {
+    "en": "Sweet cherries, wholesale, July 2026",
+    "ro": "Cireșe, cu ridicata, iulie 2026",
+    "ru": "Черешня, опт, июль 2026"
+   },
+   "src": "EastFruit / Logos Press",
+   "url": "https://logos-pres.md/noutati/preturile-la-ciresele-de-copac-de-pe-piata-interna-s-au-aliniat-la-cele-de-export/"
+  },
+  "peach": {
+   "avg": 9.1,
+   "date": "2026-09",
+   "max": null,
+   "min": null,
+   "note": {
+    "en": "Peaches, farm-gate estimate, September 2026",
+    "ro": "Piersici, estimare la poarta fermei, septembrie 2026",
+    "ru": "Персик, оценка цены у фермы, сентябрь 2026"
+   },
+   "src": "Selina Wamucii (FAOSTAT)",
+   "url": "https://www.selinawamucii.com/insights/market/moldova/peaches"
+  },
+  "pear": {
+   "avg": 24.3,
+   "date": "2026-12",
+   "max": 31,
+   "min": 17.6,
+   "note": {
+    "en": "Pears, wholesale, last 4 weeks",
+    "ro": "Pere, cu ridicata, ultimele 4 săptămâni",
+    "ru": "Груша, опт, последние 4 недели"
+   },
+   "src": "Tridge",
+   "url": "https://dir.tridge.com/prices/fresh-pear/MD"
+  },
+  "sour": {
+   "avg": 9.86,
+   "date": "2025",
+   "max": null,
+   "min": null,
+   "note": {
+    "en": "Sour cherries, home-market average, 2025 season",
+    "ro": "Vișine, media pe piața internă, sezonul 2025",
+    "ru": "Вишня, средняя цена внутри страны, сезон 2025"
+   },
+   "src": "Radio Moldova",
+   "url": "https://radiomoldova.md/p/74013"
+  },
+  "walnut": {
+   "avg": 50,
+   "date": "2026-11",
+   "max": null,
+   "min": null,
+   "note": {
+    "en": "Walnuts in shell, wholesale, autumn 2026 (kernels: 140 lei/kg)",
+    "ro": "Nuci în coajă, cu ridicata, toamna 2026 (miezul: 140 lei/kg)",
+    "ru": "Орех в скорлупе, опт, осень 2026 (ядро: 140 лей/кг)"
+   },
+   "src": "EastFruit / FreshPlaza",
+   "url": "https://www.freshplaza.com/article/9894849/moldovan-walnut-prices-reach-us-2-94-kg-as-rainfall-affects-kernel-quality/"
+  }
+ },
+ "src": {
+  "bnm": "https://www.bnm.md",
+  "maia": "https://maia.gov.md/ro/content/analiza-pre%C8%9Burilor"
+ },
+ "v": 1
+}
