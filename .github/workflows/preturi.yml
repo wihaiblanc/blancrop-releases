@@ -7,6 +7,7 @@ on:
     - cron: "17 5 * * *"   # every day at 05:17 UTC (07:17 in Chisinau in winter)
   workflow_dispatch:       # "Run workflow" button, to run it by hand
   push:
+    branches: [main]       # not when a version is published: that only adds a tag, and the robot cannot save there
     paths:
       - "robot/**"         # after the hand-kept prices are changed
 
