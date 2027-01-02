@@ -23,11 +23,11 @@
   "2026-12-07",
   "2026-12-22"
  ],
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "fx": {
   "EUR": 19.979,
   "USD": 18.8375,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "src": "BNM"
  },
  "history": {
@@ -420,7 +420,6 @@
   },
   "url": "https://maia.gov.md/sites/default/files/Documente%20atasate%20Advance%20Pagines/Pre%C8%9Buri%20estimative%2022.12.2026.pdf"
  },
- "maia_err": "no bulletins found on the MAIA pages",
  "manual": {
   "apricot": {
    "avg": 11.67,
